@@ -30,6 +30,10 @@ From productivity hacks to quirky problem solvers, ToolGenX is a growing collect
 
 
 
+### 7. [BotsTest](https://botstest.com/)
+Look up robots and their sources.
+Browse robot models and source-linked specifications, then find embodied AI datasets, benchmarks, and learning roadmaps. Public browsing does not require an account.
+
 ✨ Why Bookmark These Sites?
 No logins. No annoying ads. No paywalls.
 
